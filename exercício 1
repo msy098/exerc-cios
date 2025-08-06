@@ -1,0 +1,8 @@
+class Main {
+    public static void main(String[] args) {
+        int iu=16;
+        System.out.println(iu);
+        System.out.println("Maria M.");
+        System.out.println("Parque Vitoria");
+    }
+}
